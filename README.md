@@ -57,11 +57,11 @@ Hàm on_press được gọi mỗi khi người dùng nhấn một phím trên b
 
 Chương trình mở file log ở chế độ ghi tiếp (append) và lưu lại phím vừa nhấn. Nếu là ký tự thông thường (a, b, 1, …) thì ghi trực tiếp vào file. Nếu là phím đặc biệt (Enter, Shift, Ctrl…), chương trình sẽ ghi dưới dạng [Key.xxx] để dễ phân biệt
 
-<img width="462" height="141" alt="image" src="https://github.com/user-attachments/assets/02ae1cfa-4744-4762-b381-d565f118a073" />
+<img width="1075" height="332" alt="image" src="https://github.com/user-attachments/assets/de16b076-c76f-4288-8243-580423606841" />
 
 Truy cập vào đường dẫn để xem bàn phím đã được ghi
 
-<img width="717" height="521" alt="image" src="https://github.com/user-attachments/assets/e2e9c530-b953-440b-9d12-0737b816854d" />
+<img width="1097" height="820" alt="image" src="https://github.com/user-attachments/assets/41339bae-af9a-49f1-be47-622cba6cb513" />
 
 Chúng ta có thể thấy victim đang vào đường dẫn là "Facebook" đang nhắn tin với một ai đó với tài khoản mật khẩu là username1 và matkhau321
 
@@ -83,7 +83,7 @@ Sau đó, chương trình sử dụng ImageGrab.grab() để chụp toàn bộ m
 
 Cuối cùng, chương trình tạm dừng 30 giây trước khi lặp lại, tạo thành quá trình chụp màn hình định kỳ.
 
-<img width="720" height="516" alt="image" src="https://github.com/user-attachments/assets/d37df0b7-f83e-4699-a6c2-cebd9b871b10" />
+<img width="1178" height="577" alt="image" src="https://github.com/user-attachments/assets/85672eb6-1dea-4815-8660-25d5028f4c14" />
 
 Có thể thấy có tổng 10 ảnh màn hình được ghi lại như đã code và từ đó có thể thấy được nạn nhân đang làm những gì trên mạng.
 
@@ -118,14 +118,13 @@ Tiếp theo, chương trình kết nối đến server SMTP của Gmail, thiết
 - yourmail@gmail.com: là địa chỉ mail bạn muốn nhận
 - yourpass: là mật khẩu mail của bạn ( khuyến nghị nên sử dụng mật khẩu ứng dụng)
   
-<img width="707" height="561" alt="image" src="https://github.com/user-attachments/assets/f88c63cd-9443-4db4-b971-c640c2227515" />
-
+<img width="941" height="715" alt="image" src="https://github.com/user-attachments/assets/1cd006a2-f3e4-4d3f-a148-c604407a48ee" />
 
 Sau khi gửi thành công, file log sẽ được xóa nội dung để tránh lưu trữ lâu dài và chuẩn bị cho chu kỳ tiếp theo.
 
 Nếu có lỗi xảy ra (ví dụ: lỗi kết nối hoặc đăng nhập), chương trình sẽ bắt exception và in ra thông báo lỗi.
 
-<img width="1920" height="673" alt="image" src="https://github.com/user-attachments/assets/841bee62-338f-4cd3-970a-3a9025db1292" />
+<img width="1527" height="517" alt="image" src="https://github.com/user-attachments/assets/dcc9394e-cc2c-48e2-8c68-42dc18ee34a5" />
 
 Chúng ta có thể thấy toàn bộ dữ liệu nội dung được ghi ở bàn phím đã được gửi về email -> rất nguy hiểm và có thể bị lợi dung để lấy thông tin từ đó tạo nên những cuộc tấn mạng của các hacker.
 
